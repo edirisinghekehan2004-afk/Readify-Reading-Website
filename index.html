@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="icon" href="icons/icon.jpg">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="index.html">Readify Reading</a>
+        <nav class="Navigation-Bar" id="NavigationBar">
+            <a href="index.html">Home</a> |
+            <a href="explore.html">Explore</a> |
+            <a href="progress.html">Progress</a> |
+            <a href="recommendation.html">recommendation</a> |
+            <a href="flow.html">Flow</a> |
+            <a href="feedback.html">Feedback</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="Hero-Section">
+        <section class="Quote-Text">
+            <div class="Text-Left">
+                <div id="TextArea" class="Text-Area">
+                    <h2 id="Quote">"Reading a one great novel is like Opening a window to a new world."</h2>
+                    <p id="Author">— Unknown</p>
+                </div>
+
+                <div class="Author-of-the-Day" id="AuthorOfTheDay">
+                    <h3>Today Best Author</h3>
+                    <div id="FeaturedContent"></div>
+                </div>
+            </div>
+            <div class="Image-Right">
+                <img src="images/hero-image.jpg" alt="Hero image">
+            </div>
+        </section>
+
+        <section class="Newsletter-Subscription">
+            <h4>Subscribe to our Newsletter</h4>
+            <form id="NewsletterSubscription">
+                <input type="email" id="NewsletterEmail" placeholder="person@gmail.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <p id="localStorage" class="muted"></p>
+        </section>
+    </main>
+
+    <footer class="Footer">
+        <div>© Readify — where reading comes alive</div>
+        <div class="Footer-Links">
+            <a href="#About">About</a> |
+            <a href="#Privacy">Privacy</a> |
+            <a href="#Contact">Contact</a> |
+        </div>
+    </footer>
+
+    <script src="JS/common.js"></script>
+    <script src="JS/home.js"></script> 
+</body>
+</html>

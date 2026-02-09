@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow</title>
+    <link rel="stylesheet" href="CSS/flow.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="home.html">Readify Reading</a>
+        <nav class="Navigation-Bar" id="NavigationBar">
+            <a href="index.html">Home</a> |
+            <a href="explore.html">Explore</a> |
+            <a href="progress.html">Progress</a> |
+            <a href="recommendation.html">recommendation</a> |
+            <a href="flow.html">Flow</a> |
+            <a href="feedback.html">Feedback</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="Reading-Flow">
+        <h2>Reading Flow</h2>
+        <div class="Cozy-Sounds">
+            <button id="PlaySounds">Play Sound</button>
+            <button id="StopSounds">Stop Sound</button>
+        </div>
+
+        <h3>Completed Books</h3>
+        <ul id="CompletedBooks"></ul>
+    </main>
+
+    <audio id="CozySounds" loop>
+        <source src="Audio/calming-rain-loop-398653.mp3" type="Audio/mpeg">
+    </audio>
+
+    <script src="JS/common.js"></script>
+    <script src="JS/flow.js"></script>
+</body>
+</html>

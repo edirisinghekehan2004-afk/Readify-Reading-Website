@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendation</title>
+    <link rel="stylesheet" href="CSS/recommendation.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="home.html">Readify Reading</a>
+        <nav class="Navigation-Bar" id="NavigationBar">
+            <a href="index.html">Home</a> |
+            <a href="explore.html">Explore</a> |
+            <a href="progress.html">Progress</a> |
+            <a href="recommendation.html">Recommendation</a> |
+            <a href="flow.html">Flow</a> |
+            <a href="feedback.html">Feedback</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="Book-Suggestion">
+        <h2>Random Book Suggestion</h2>
+        <label for="SelectGenre">Genre</label>
+        <select id="SelectGenre" name="SelectGenre"></select>
+
+        <label for="SelectLength">Length</label>
+        <select id="SelectLength" name="SelectLength">
+            <option value="Either">Either</option>
+            <option value="Short">Short (&lt;200 Pages)</option>
+            <option value="Medium">Medium (200-400 Pages)</option>
+            <option value="Long">Long (&gt;400 Pages)</option>
+        </select>
+
+        <div class="Book-Data" id="BookData">
+            <button id="Pick">Pick a Book</button> 
+            <div id="BookResult" class="Book-Result-Hidden"></div>
+            <button id="PickAgain" class="Pick-Again-Hidden">Pick a Book again</button>
+            <button id="SaveRecommendation" class="Recommendation-List-Hidden">Save My Recommendation</button>
+        </div>
+
+        <h3>Reading List</h3>
+        <ul id="ReadingList"></ul>
+    </main>
+
+    <script src="JS/common.js"></script>
+    <script src="JS/data.js"></script>
+    <script src="JS/recommendation.js"></script>    
+</body>
+</html>

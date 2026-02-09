@@ -1,0 +1,228 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+body{
+    line-height: 1.7;
+    background-color: #edeef3;
+    color: #2c2a2a;
+}
+
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    background-color: #1a2530;
+    color: #f8f5f5;
+    padding: 20px 40px;
+}
+
+.logo{
+    color: #f7f6f6;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Navigation-Bar a{
+    font-size: 1rem;
+    text-decoration: none;
+    margin: 0 9px;
+    color: #f6f2f2;
+}
+
+.Navigation-Bar a:hover{
+    text-decoration: underline;
+}
+
+.hamburger{
+    border: none;
+    width: 30px;
+    height: 22px;
+    position: relative;
+    cursor: pointer;
+    display: none;
+    background: none;
+}
+
+.hamburger span{
+    height: 3px;
+    width: 100%;
+    position: absolute;
+    border-radius: 5px;
+    transition: all 0.35s ease;
+    left: 0;
+    background: #f8f7f7;
+}
+
+.hamburger span:nth-child(1){
+    top: 0;
+}
+
+.hamburger span:nth-child(2){
+    top: 9px;
+}
+
+.hamburger span:nth-child(3){
+    top: 18px;
+}
+
+.hamburger.active span:nth-child(1){
+    transform: rotate(45deg);
+    top: 9px;
+}
+
+.hamburger.active span:nth-child(2){
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3){
+    transform: rotate(-45deg);
+    top: 9px;
+}
+
+.Book-Suggestion{
+    max-width: 860px;
+    margin: auto;
+    padding: 70px 50px;
+}
+
+.Book-Suggestion h2{
+    margin-bottom: 35px;
+    color: #19222b;
+    text-align: center;
+}
+
+.Book-Suggestion label{
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-size: 1rem;
+    display: block;
+}
+
+.Book-Suggestion select{
+    padding: 10px 15px;
+    outline: none;
+    border: 2px solid #cac8c8;
+    border-radius: 7px;
+    width: 100%;
+}
+
+.Book-Suggestion select:focus{
+    border-color: #1a242d;
+}
+
+.Book-Data{
+    text-align: center;
+    margin-top: 30px;
+    background: #f7f5f5;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 7px 15px rgba(0,0,0,0.08);
+}
+
+.Book-Data button{
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 7px;
+    padding: 12px 20px;
+    margin: 10px 5px;
+}
+
+#Pick{
+    color: #1a232d;
+    background-color: #f7c604;
+}
+
+#PickAgain{
+    color: #1a232d;
+    background-color: #f9c802;
+}
+
+#SaveRecommendation{
+    color: #fffdfd;
+    background-color: #48aa4b;
+}
+
+.Book-Data button:hover{
+    opacity: 0.9;
+}
+
+#BookResult{
+    padding: 20px;
+    background-color: #f5f6fa;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+#BookResult h4{
+    color: #464545;
+    margin-bottom: 8px;
+}
+
+#BookResult p{
+    color: #454545;
+    font-size: 0.95rem;
+}
+
+.Book-Suggestion h3{
+    color: #18212b;
+    margin-top: 40px;
+}
+
+#ReadingList{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#ReadingList li{
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    background: #fcfafa;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+}
+
+.Book-Result-Hidden{
+    display: none;
+}
+
+.Pick-Again-Hidden{
+    display: none;
+}
+
+.Recommendation-List-Hidden{
+    display: none;
+}
+
+@media (max-width:770px){
+    .Navigation-Bar{
+        flex-direction: column;
+        position: absolute;
+        display: none;
+        top: 65px;
+        right: 20px;
+        padding: 15px;
+        border-radius: 8px;
+        background-color: #1a242e;
+    }
+    
+    .Navigation-Bar.show{
+    display: flex;
+    }
+
+    .Navigation-Bar a{
+        margin: 10px 0;
+    }
+
+    .hamburger{
+        display: block;
+    }
+}

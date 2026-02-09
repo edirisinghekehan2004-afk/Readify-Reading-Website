@@ -1,0 +1,215 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+body{
+    line-height: 1.7;
+    background-color: #edeef3;
+    color: #2c2a2a;
+}
+
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    background-color: #1a2530;
+    color: #f8f5f5;
+    padding: 20px 40px;
+}
+
+.logo{
+    color: #f7f6f6;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Navigation-Bar a{
+    font-size: 1rem;
+    text-decoration: none;
+    margin: 0 9px;
+    color: #f6f2f2;
+}
+
+.Navigation-Bar a:hover{
+    text-decoration: underline;
+}
+
+.hamburger{
+    border: none;
+    width: 30px;
+    height: 22px;
+    position: relative;
+    cursor: pointer;
+    display: none;
+    background: none;
+}
+
+.hamburger span{
+    height: 3px;
+    width: 100%;
+    position: absolute;
+    border-radius: 5px;
+    transition: all 0.35s ease;
+    left: 0;
+    background: #f8f7f7;
+}
+
+.hamburger span:nth-child(1){
+    top: 0;
+}
+
+.hamburger span:nth-child(2){
+    top: 9px;
+}
+
+.hamburger span:nth-child(3){
+    top: 18px;
+}
+
+.hamburger.active span:nth-child(1){
+    transform: rotate(45deg);
+    top: 9px;
+}
+
+.hamburger.active span:nth-child(2){
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3){
+    transform: rotate(-45deg);
+    top: 9px;
+}
+
+.Progress-Section{
+    max-width: 850px;
+    padding: 70px 50px;
+    margin: auto;
+}
+
+.Progress-Section h2{
+    color: #18212b;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.Tracker-Form{
+    padding: 30px;
+    border-radius: 12px;
+    gap: 15px;
+    box-shadow: 0 7px 15px rgba(0,0,0,0.07);
+    background: #f7f5f5;
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+}
+
+.Tracker-Form label{
+    font-size: 1rem;
+    color: #414040;
+    grid-column: span 2;
+}
+
+.Tracker-Form input{
+    padding: 10px 14px;
+    border-radius: 6px;
+    outline: none;
+    border: 1px solid #c5c3c3;
+    grid-column: span 2;
+}
+
+.Tracker-Form input:focus{
+    border-color: #172029;
+}
+
+.Tracker-Form button{
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.Tracker-Form button[type="submit"]{
+    color: #ffffff;
+    background-color:  #1b252f;
+}
+
+#SavingProgress{
+    color: #182129;
+    background-color: #f9c805;
+}
+
+.Show-Results{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.Progress{
+    height: 30px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    background: #dbdada;
+    border-radius: 30px;
+}
+
+.Progress-Bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: width 0.6s ease;
+    color: #fcf9f9;
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg,#161e26,#3c4f61);
+}
+
+#PercentageTime{
+    font-size: 0.90rem;
+}
+
+#EstimatedTime{
+    margin-top: 10px;
+    color: #2f2e2e;
+    font-size: 1rem;
+}
+
+.muted{
+    color: #626060;
+    margin-top: 9px;
+    font-size: 0.90rem;
+}
+
+@media (max-width:770px){
+    .Navigation-Bar{
+        flex-direction: column;
+        position: absolute;
+        display: none;
+        top: 65px;
+        right: 20px;
+        padding: 15px;
+        border-radius: 8px;
+        background-color: #1a242e;
+    }
+    
+    .Navigation-Bar.show{
+    display: flex;
+    }
+
+
+    .Navigation-Bar a{
+        margin: 10px 0;
+    }
+
+    .hamburger{
+        display: block;
+    }
+
+    .Tracker-Form{
+        grid-template-columns: 1fr;
+    }
+}

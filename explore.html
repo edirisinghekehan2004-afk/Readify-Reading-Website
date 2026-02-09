@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore</title>
+    <link rel="stylesheet" href="CSS/explore.css">
+    <link rel="icon" href="icons/icon.jpg">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="home.html">Readify Reading</a>
+        <nav class="Navigation-Bar" id="NavigationBar">
+            <a href="index.html">Home</a> |
+            <a href="explore.html">Explore</a> |
+            <a href="progress.html">Progress</a> |
+            <a href="recommendation.html">recommendation</a> |
+            <a href="flow.html">Flow</a> |
+            <a href="feedback.html">Feedback</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="Book-Section">
+        <section class="Filter-Books">
+            <input id="SearchBooks" placeholder="Search by genre,title, or author."/>
+            <select id="genre">
+                <option value="AllGenres">Other</option>
+            </select>
+        </section>
+
+        <section id="BookCard" class="Book-Card"></section>
+    </main>
+
+    <div id="modal" class="modal-hidden" role="dialog" aria-label="true">
+        <div class="modal-section">
+            <button class="hidden-modal" id="HiddenModal">✕</button>
+            <div id="ModalArea"></div>
+        </div>
+    </div>
+
+    <script src="JS/common.js"></script>
+    <script src="JS/data.js"></script>
+    <script src="JS/explorer.js"></script>
+</body>
+</html>

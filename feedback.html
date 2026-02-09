@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="CSS/feedback.css">
+</head>
+
+<header class="navbar">
+    <a class="logo" href="home.html">Readify Reading</a>
+    <nav class="Navigation-Bar" id="NavigationBar">
+        <a href="index.html">Home</a> |
+        <a href="explore.html">Explore</a> |
+        <a href="progress.html">Progress</a> |
+        <a href="recommendation.html">Recommendation</a> |
+        <a href="flow.html">Flow</a> |
+        <a href="feedback.html">Feedback</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main class="Feedback-Section">
+    <h2>Feedback Form</h2>
+
+    <form id="FeedbackForm">
+        <label for="FullName">Name:</label>
+        <input type="text" id="FullName" required minlength="2">
+
+        <label for="UserEmail">Email:</label>
+        <input type="email" id="UserEmail" required>
+
+        <label for="FeedbackMessage">Message:</label>
+        <textarea id="FeedbackMessage" required minlength="10"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="ConfirmationMessage" class="muted"></p>
+
+    <section class="FAQ-Accordian-Section">
+        <h3>FAQ Part</h3>
+
+        <div class="Question-Answer">
+            <button class="Question-Activate">
+                What's the procedure of saving a book?
+            </button>
+            <div class="Answer-Activate">
+                Click “Save My Recommendation” on the recommendation page.
+            </div>
+        </div>
+
+        <div class="Question-Answer">
+            <button class="Question-Activate">
+                Can I use Readify Reading without Internet?
+            </button>
+            <div class="Answer-Activate">
+                Yes. you can use Readify by downloading pages for local viewing, offering an experience similar to a native application.
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="JS/common.js"></script>
+<script src="JS/feedback.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress</title>
+    <link rel="stylesheet" href="CSS/progress.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="home.html">Readify Reading</a>
+        <nav class="Navigation-Bar" id="NavigationBar">
+            <a href="index.html">Home</a> |
+            <a href="explore.html">Explore</a> |
+            <a href="progress.html">Progress</a> |
+            <a href="recommendation.html">recommendation</a> |
+            <a href="flow.html">Flow</a> |
+            <a href="feedback.html">Feedback</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="Progress-Section">
+        <h2>Reading Progress Tracker</h2>
+        <form id="TrackerForm" class="Tracker-Form">
+            <label for="Total-Pages">Total Pages:</label>
+            <input type="number" id="TotalPages" name="TotalPages" required min="1">
+            <label for="Pages-Read">Pages Read:</label>
+            <input type="number" id="PagesRead" name="PagesRead" required min="0">
+            <label for="Reading-Speed">Reading Speed:</label>
+            <input type="number" id="ReadingSpeed" name="ReadingSpeed" required min="1">
+            <button type="submit">Calculate</button>
+            <button type="button" id="SavingProgress">Save Progress</button>
+        </form>
+
+        <div class="Show-Results" id="ShowResults">
+            <div class="Progress">
+                <div class="Progress-Bar" id="ProgressBar"><span id="PercentageTime">0%</span></div>
+            </div>
+            <p id="EstimatedTime"></p>
+            <p id="localStorage" class="muted"></p>
+        </div>
+    </main>
+    <script src="JS/common.js"></script>
+    <script src="JS/progress.js"></script>
+</body>
+</html>
